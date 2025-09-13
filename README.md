@@ -1,0 +1,2 @@
+# Pyhtonda_foydalanuvchi_kiritgan_son_bn_ishlashsh
+Bu reporisitory da foydalanuvhi kiritgan sonlar bn amallarni koramz
